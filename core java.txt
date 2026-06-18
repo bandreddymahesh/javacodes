@@ -1,0 +1,1480 @@
+ /*1)Create JAVA Application where we have one class, it contains one non-static method like Display, Which is going to return nothing and 
+does not have any formal parameters, this method has to print any user-friendly message on the console while we invoke this method under the main method. (CallingMethod.java)
+*/
+
+class A{
+void display(){
+System.out.println("hi mahesh");
+}
+public static void main(String[]args){
+A a=new A();
+a.display();
+}
+}
+
+
+
+/*2 Create JAVA Application where we have one class, it contains one non-static method like display, it contains one parameter like String, which is going to print 
+the value of the string,this method is going to return nothing then, invoke this method under the main method.*/
+
+class A{
+void display(String s){
+System.out.println(s);
+}
+public static void main(String[]args){
+A a=new A();
+a.display("Govinda");
+}
+}
+
+
+/*3 Create Java Application where we have one class, it contains one non-static method like Display having parameter Boolean, it has to print the value of Boolean and 
+it is going to return nothing then invoke this method under the main method.*/
+class A{
+void display(Boolean b){
+System.out.println(b);
+}
+public static void main(String[]args){
+A a=new A();
+a.display(true);
+}
+}
+
+
+/*4 Create a Java Application where we have one class, it contains a non-static method m1 having parameter String and returns nothing. A static method m2 having parameter
+ integer and returns nothing. Both methods have to print the value of parameter. Then invoke both the methods under main method.*/
+class A{
+void m1(String s){
+System.out.println(s);
+}
+static void m2(int i){
+System.out.println(i);
+}
+public static void main(String[]args){
+A a=new A();
+a.m1("3");
+A.m2(399);
+}
+}
+
+/*5 Create a java application where we have one class it contains one non-static method display having a parameter integer, it has to print the value of an integer.
+ and which is going to return nothing then invoke this method under the main method by providing dynamic input*/
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+void display(int i){
+System.out.println(i);
+}
+public static void main(String[]args){
+A a=new A();
+a.display(sc.nextInt());
+
+}
+}
+
+
+/*6 Create a java application where we have one class, it contains a non-static method m1 having parameter float and returns nothing.
+A static method m2 having parameter integer returns nothing. A non-static method m3 having parameter Boolean returns nothing. 
+Then invoke all these methods under main by providing dynamic inputs.*/
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+void m1(float f){
+System.out.println(f);
+}
+static void m2(int i){
+System.out.println(i);
+}
+void m3(boolean b){
+System.out.println(b);
+}
+public static void main(String[]args){
+A a=new A();
+System.out.println("float value");
+a.m1(sc.nextFloat());
+System.out.println("int value");
+A.m2(sc.nextInt());
+System.out.println("boolean value");
+a.m3(sc.nextBoolean());
+}
+}
+
+ /*7 Create Java Application where we have one class it contains one non-static method m1 having parameters float and string, it has to print both values
+ and it returns nothing, one static method m2 having parameters Boolean and long, has to print both values and it returns nothing, one non-static method m3 
+having parameters character and integer, it has to print both values and it returns nothing then invoke all these methods under the main by providing dynamic inputs*/
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+void m1(float f,String s){
+System.out.println(f);
+System.out.println(s);
+}
+static void m2(boolean b,long l){
+System.out.println(b);
+System.out.println(l);
+}
+void m3(char c,int i){
+System.out.println(c);
+System.out.println(i);
+}
+public static void main(String[]args){
+A a=new A();
+a.m1(sc.nextFloat(),sc.next());
+A.m2(sc.nextBoolean(),sc.nextLong());
+a.m3(sc.next().charAt(0),sc.nextInt());
+}
+}
+
+/* 8 Create Java Application where we have one class it contains one non-static method m1 having a parameter integer and it is going to return an integer value and then,
+ invoke this method under the main method by providing dynamic input.*/
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+void m1(int i){
+System.out.println(i);
+}
+public static void main(String[]args){
+A a=new A();
+System.out.println("enter number:");
+a.m1(sc.nextInt());
+}
+}
+
+/*9 Create Java Application where we have one class, it contains one static method like m2, having parameter String and it is going to return String value then 
+invoke this method under main by providing dynamic input */
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+static void m2(String s){
+System.out.println(s);
+}
+public static void main(String[]args){
+A a=new A();
+System.out.println("enter number:");
+A.m2(sc.next());
+}
+}
+
+
+/*10 Create a Java Application where we have one class, it contains one non-static method m1 with parameter int and returns a Boolean value,
+ and a static method m2 with parameter float and returns a character value, then invoke both the methods under the main method by providing dynamic inputs.*/
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+boolean m1(int i){
+System.out.println(i);
+return sc.nextBoolean();
+}
+static char m2(float f){
+System.out.println(f);
+return sc.next().charAt(0);
+}
+public static void main(String[]args){
+A a=new A();
+System.out.println(a.m1(sc.nextInt()));
+System.out.println(A.m2(sc.nextFloat()));
+}
+}
+
+
+/*11 Create a Java Application where we have one class, it contains methods like static m1 having parameter Boolean which is going to return a Boolean value.
+ non-static method m2 having parameter character which is going to return character value. static method m3 having parameter double which is going to 
+return a double value. non-static method m4 having parameter long which is going to return a long value. static method m5 having parameter float which is 
+going to return float value non-static method m6 having parameter String which is going to return String value. then invoke all these methods under the main method
+ by providing dynamic inputs*/
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+static boolean m1(boolean b){
+return b;
+}
+char m2(char c){
+return c;
+}
+static double m3(double d){
+return d;
+}
+long m4(long l){
+return l;
+}
+static float m5(float f){
+return f;
+}
+String m6(String s){
+return s;
+}
+public static void main(String[]args){
+A a=new A();
+System.out.println(A.m1(sc.nextBoolean()));
+System.out.println(a.m2(sc.next().charAt(0)));
+System.out.println(A.m3(sc.nextDouble()));
+System.out.println(a.m4(sc.nextLong()));
+System.out.println(A.m5(sc.nextFloat()));
+System.out.println(a.m6(sc.next()));
+}
+
+
+}
+
+
+/*12 Create one java application where we have one class it contains one non-static method m1 having parameter character and it is going to a Boolean value,
+ invoke this method under main by providing dynamic input. */
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+boolean m1(char c){
+System.out.println(c);
+return sc.nextBoolean();
+}
+public static void main(String[]args){
+A a=new A();
+System.out.println(a.m1(sc.next().charAt(0)));
+}
+}
+
+
+/*13 Create a java application where we have one class it contains one non-static method m1 having the parameter String and is going to return an integer value, 
+and a static method m2 having the parameter Boolean and it is going to return a float value, a non-static method m3 having parameter character and it is going to return 
+a double value, then invoke all these methods under the main by providing dynamic inputs for both parameters and return types.*/
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+int m1(String s){
+System.out.println(s);
+Scanner sc=new Scanner(System.in);
+return sc.nextInt();
+}
+static float m2(boolean b){
+System.out.println(b);
+Scanner sc=new Scanner(System.in);
+return sc.nextFloat();
+}
+double m3(char c){
+System.out.println(c);
+Scanner sc=new Scanner(System.in);
+return sc.nextDouble();
+}
+public static void main(String[]args){
+A a=new A();
+System.out.println(a.m1(sc.next()));
+System.out.println(A.m2(sc.nextBoolean()));
+System.out.println(a.m3(sc.next().charAt(0)));
+}
+}
+
+
+/*14 Create a java application where we have one class, it contains one non-static method like m1 having a parameter integer and is going to return nothing, 
+the nonstatic method m2 has a parameter string and it is going to return nothing, nonstatic method m3 has a parameter float and it returns nothing,
+ nonstatic method m4 having parameter boolean and it is going to return nothing, nonstatic method m5 having parameter double and it returns nothing. 
+then invoke m1 method under m2, m2 method under m3, m3 under m4, m4 under m5 and m5 under main method by providing dynamic input */
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+void m1(int i){
+System.out.println(i);
+
+}
+void m2(String s){
+System.out.println(s);
+a.m1(sc.nextInt());
+
+
+}
+void m3(float f){
+System.out.println(f);
+a.m2(sc.next());
+
+}
+void m4(boolean b){
+System.out.println(b);
+a.m3(sc.nextFloat());
+
+}
+void m5(double d){
+System.out.println(d);
+a.m4(sc.nextBoolean());
+
+}
+public static void main(String[]args){
+A a=new A();
+a.m5(sc.nextDouble());
+}
+}
+
+
+
+/*15 Create a java application where we have one class, it contains one non-static method like m1 having a parameter integer and is going to return nothing, 
+the nonstatic method m2 has a parameter string and it is going to return nothing, nonstatic method m3 has a parameter float and it returns nothing, 
+nonstatic method m4 having parameter boolean and it is going to return nothing, nonstatic method m5 having parameter double and it returns nothing.
+ then invoke m1 method under m2, m2 method under m3, m3 under m4, m4 under m5 and m5 under main method by providing dynamic input */
+
+
+import java.util.Scanner;
+class A{
+static Scanner sc=new Scanner(System.in);
+void m1(int i){
+system.out.println(i);
+
+}
+void m2(String s){
+system.out.println(m1(sc.nextInt()));
+
+}
+void m3(float f){
+system.out.println(m2(sc.next()));
+
+}
+void m4(boolean b){
+system.out.println(m3(sc.nextFloat()));
+
+}
+void m5(double d){
+system.out.println(m4(sc.nextBoolean()));
+
+}
+public static void main(String[]args){
+Scanner sc=new Scanner(System.in);
+A a=new A();
+system.out.println(a.m5(sc.nextDouble()));
+
+}
+}
+
+
+/*16 create a java application where we have one class where we have methods like non-static method m1 having parameter string and it is going to return an integer value,
+ static method m2 having parameter boolean and it's going to return an integer value. then invoke m1 method under m2, m2 has to return the integer value with addition 
+of m1 return value, then invoke m2 under main by taking dynamic inputs*/
+import java.util.Scanner;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+int m1(String s){
+System.out.println(s);
+return sc.nextInt();
+}
+static int m2(boolean b){
+System.out.println(b);
+int m1value=a.m1("enter integer:");
+int m2value=sc.nextInt();
+return m2value+m1value;
+}
+public static void main(String[]args){
+System.out.println(A.m2(sc.nextBoolean()));
+}
+}
+
+
+/*17 create a java application where we have one class, it contains methods like add having two parameters as integers, it is going returns the value as the addition
+ of two formal parameters, method sub having two parameters as integers and it is going to return the value as subtraction of two parameters,
+ method multi which doesn't have any parameters and it has to return the value as multiplication of both ‘add’ and ‘sub’ method results. then invoke multi under the
+ main method by providing input values dynamically. */
+import java.util.Scanner;
+class A{ 
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+int add(int i1,int i2){
+int addvalue1=sc.nextInt();
+int addvalue2=sc.nextInt();
+return addvalue1+addvalue2;
+} 
+int sub(int i3,int i4){
+int subvalue1=sc.nextInt();
+int subvalue2=sc.nextInt();
+return subvalue1-subvalue2;
+} 
+int multi(){
+int multivalue1=a.add(sc.nextInt(),sc.nextInt());
+System.out.println("Result: " + multivalue1);
+int multivalue2=a.sub(sc.nextInt(),sc.nextInt());
+System.out.println("Result: " + multivalue2);
+return multivalue1*multivalue2;
+} 
+public static void main(String[]args){
+System.out.println(a.multi());
+}
+}
+
+
+
+/*18 Create a java application where we have one class, it contains methods like m1 having parameter int and it is going returns a string value,
+ method m2 having parameter boolean and it is going returns the m1’s return value as the return type, method m3 having parameter float and it is going to
+ return a boolean value, method m4 having parameter char and it is going to returns the m3’s boolean value as return type then invoke m2 and m4 methods under main
+ by providing dynamic inputs.*/
+import java.util.Scanner;
+class A{ 
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+String m1(int i){
+System.out.println(i);
+return sc.next();
+} 
+String m2(boolean b){
+System.out.println(b);
+System.out.println("enter m1 integer");
+String svalue=a.m1(sc.nextInt());
+return svalue;
+} 
+boolean m3(float f){
+System.out.println(f);
+return sc.nextBoolean();
+} 
+boolean m4(char c){
+System.out.println(c);
+System.out.println("enter m3 float");
+boolean bvalue=a.m3(sc.nextFloat());
+return bvalue;
+} 
+ 
+public static void main(String[]args){
+System.out.println(a.m2(sc.nextBoolean()));
+System.out.println(a.m4(sc.next().charAt(0)));
+}
+}
+
+
+/* 19 Create a java application where we have one class it contains methods like M1 having a parameter string and it is going to return a Boolean value,
+ method M2 has a parameter float and it is going to return nothing then invoke method M1 under M2 and then M2 under the main method by providing dynamic inputs*/
+class A{
+static java.util.Scanner sc=new java.util.Scanner(System.in);
+static A a=new A();
+boolean m1(String s){
+System.out.println(s);
+return sc.nextBoolean();
+}
+void m2(float f){
+System.out.println(f);
+System.out.print(a.m1(sc.next()));//here return boolean value of m1 stored 
+}
+public static void main(String[]args){
+a.m2(sc.nextFloat());
+}
+
+}
+public static void main(String[]args){
+
+/*20 Create a java application where we have one class it contains methods like m having parameter string and it is going to return a Boolean value, 
+method n having parameter Boolean and it is going to return double value and then invoke m under n method and n method under main by providing dynamic inputs */
+import java.util.Scanner;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+boolean m(String s){
+System.out.print(s);
+return sc.nextBoolean();
+}
+double n(boolean b){
+System.out.print(b);
+System.out.print(a.m(sc.next()));
+return sc.nextDouble();
+}
+public static void main(String[]args){
+System.out.println(a.n(sc.nextBoolean()));
+
+}
+
+}
+
+
+
+/*21.Create a java application where we have one class it contains methods like M1 which does not have any parameter and returns nothing, 
+method M2 which does not have any parameter and returns nothing then invoke M1 under M2 and then M2 under the main method,
+ both M1 and M2 methods have to print any user-friendly message on the console*/
+import java.util.Scanner;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+void m1(){
+System.out.println("hello");
+}
+void m2(){
+System.out.println("hlo");
+m1();
+}
+public static void main(String[]args){
+a.m2(); /*1)Create JAVA Application where we have one class, it contains one non-static method like Display, Which is going to return nothing and 
+does not have any formal parameters, this method has to print any user-friendly message on the console while we invoke this method under the main method. (CallingMethod.java)
+*/
+
+class A{
+void display(){
+System.out.println("hi mahesh");
+}
+public static void main(String[]args){
+A a=new A();
+a.display();
+}
+}/*21.Create a java application where we have one class it contains methods like M1 which does not have any parameter and returns nothing, 
+method M2 which does not have any parameter and returns nothing then invoke M1 under M2 and then M2 under the main method,
+ both M1 and M2 methods have to print any user-friendly message on the console*/
+import java.util.Scanner;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+void m1(){
+System.out.println("hello");
+}
+void m2(){
+System.out.println("hlo");
+m1();
+}
+public static void main(String[]args){
+a.m2();
+}
+}
+}
+}
+
+/*22 Create a java application where we have one class it contains methods like M1 having parameter string and it is going returns nothing,
+ method M2 having parameter Boolean and it is going returns nothing then invoke method M1 under M2 and then invoke method M2 under the main method by
+ providing dynamic inputs.*/
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+void m1(String s){
+System.out.print(s);
+}
+void m2(boolean b){
+System.out.print(b);
+String s=sc.next();
+m1(s);
+}
+public static void main(String[]args)
+{
+A a=new A();
+boolean b=sc.nextBoolean();
+a.m2(b);
+
+} 
+}
+
+/*23.Create a java application where we have one class it contains methods like M1 does not have any parameter and it has to return a float value, 
+method M2 which does not have any parameter and returns a Boolean value then invoke method M1 under M2 and then invoke method M2 under the main method
+ by providing dynamic inputs */
+import java.util.*;
+class A
+{ 
+static Scanner sc=new Scanner(System.in); 
+float m1(){
+return sc.nextFloat();
+}  
+boolean m2(){
+float f=m1();
+System.out.print(f);
+return sc.nextBoolean();
+}
+public static void main(String[]args)
+{
+A a=new A();
+System.out.print(a.m2());
+}
+
+
+
+
+}
+
+
+
+/*24 Create a java application where we have one class it contains methods like M1 having a parameter string and has to return a Boolean value, 
+static method M2 having parameter char and it has to return nothing, and nonstatic method M3 which does not have any parameter and it has to return int value,
+ static method M4 having parameter double and it has to return string value then invoke M1 under M2, M2 under M3, M3 under M4 and then M4 under 
+main by providing dynamic inputs. */
+import java.util.Scanner;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+boolean m1(String s)
+{
+
+return sc.nextBoolean();
+}
+static void m2(char c){
+System.out.print(a.m1(sc.next()));
+}
+int m3(){
+m2(sc.next().charAt(0));
+return sc.nextInt();
+}
+static String m4(double d){
+System.out.print(a.m3());
+return sc.next();
+}
+public static void main(String[]args){
+System.out.print(m4(sc.nextDouble()));
+}
+
+
+
+
+
+
+}
+
+
+
+/* 25 create java app where we have one class, it contains nonstatic method m2 having parameter string and it is going to return a boolean value,
+ static method m3 having parameter integer and it is going to return char value then invoke m2 under m3 and then m3 under the main method by
+ providing dynamic inputs without using the import keyword*/
+class A
+{
+static java.util.Scanner sc=new java.util.Scanner(System.in);
+static A a=new A();
+boolean m2(String s){
+return sc.nextBoolean();
+}
+static char m3(int i){
+System.out.print(a.m2(sc.next()));
+return sc.next().charAt(0);
+
+}
+public static void main(String[]args){
+System.out.print(m3(sc.nextInt()));
+}
+
+
+}
+
+
+
+
+
+/*26 Create a Java Application where we have one class it contains one static method m1 having no parameters and returns a Class variable,
+ nonstatic method m2 having a parameter boolean and returns nothing, then invoke both methods under the main by providing dynamic inputs and 
+without creating an object or without using object reference directly*/
+import java.util.Scanner;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A m1(){
+return new A();
+}
+void m2(boolean b){
+System.out.print(b);
+}
+public static void main(String[]args)
+{
+A a=m1();
+new A().m2(sc.nextBoolean());
+//a.m2(sc.nextBoolean());or m1().m2(sc.nextBoolean());
+
+}
+
+
+
+}
+
+
+
+/*27.	Create a Java Application where we have one class, it contains one static method m1 having parameter class variable and returns nothing,
+ then invoke this method under main by providing dynamic inputs*/
+import java.util.Scanner;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static void m1(A a){
+System.out.print("hi");
+}
+public static void main(String[]args){
+A a=new A();
+m1(new A());
+
+}
+
+
+/*28.	Create a java application where we have one class, it contains one static method m1 having no parameters and returns a class variable, 
+nonstatic method m2 having a parameter class variable and returns a boolean, nonstatic method m3 having a parameter boolean and returns a String value, 
+nonstatic method m4 having parameter integer and returns float value, then invoke all the methods under main by providing dynamic inputs and 
+without creating object directly or without using object reference directly.*/
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A m1(){
+return new A();
+}
+boolean m2(A a){
+return sc.nextBoolean();
+}
+String m3(boolean b){
+return sc.next();
+}
+float m4(int i){
+return sc.nextFloat();
+}
+public static void main(String[]args){
+A a=m1();
+a.m2(a);
+a.m3(sc.nextBoolean());
+a.m4(sc.nextInt());
+}
+
+
+
+
+
+}
+
+}
+
+
+
+//29 static variable and non static variable preference concept
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A obj1=new A();
+int a=sc.nextInt();
+static boolean b=sc.nextBoolean();
+float f=sc.nextFloat();
+static char c=sc.next().charAt(0);
+
+public static void main(String[]args)
+{
+A obj2=new A();
+}
+
+
+
+}
+
+
+
+
+/* 30 create a java application where we hava a class it contains 3 non static global or instance variables int,float,char and it also have 3 static variables 
+boolean,String,double and we also have a non static method m1 with no parameters and returns nothing then we have a static method m2 with no params and no returns 
+print all the instance variables and static variables values in the both m1() and m2() invoke them into main(). */
+import java.util.Scanner;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static A a=new A();
+int i=sc.nextInt();
+float f=sc.nextFloat();
+char c=sc.next().charAt(0);
+static boolean b=sc.nextBoolean();
+static String s=sc.next();
+static double d=sc.nextDouble();
+void m1(){
+System.out.print(i+" "+f+" "+c);
+System.out.print(b+" "+s+" "+d);
+
+}
+static void m2(){
+System.out.print(b+" "+s+" "+d);
+System.out.print(a.i+" "+a.f+" "+a.c);
+
+}
+public static void main(String[]args){
+a.m1();
+m2();
+
+
+}
+
+}
+
+
+
+/* 31 Create a Java Application where we have one class, it contains a default constructor, and it has to display any user-friendly message on the console 
+while we invoke this under the main method*/
+
+
+class A
+{
+A(){
+System.out.print("hi");
+}
+
+ public static void main(String[]args)
+{
+  A a=new A();
+}
+}
+
+
+/* 32.	Create a Java Application, where we have one class, it contains one parameterized constructor, a parameter like String then it has to print the value of
+ the string while we invoke this under main by providing dynamic inputs*/
+
+import java.util.*;
+class A{
+static Scanner sc=new Scanner(System.in);
+A(String s){
+System.out.print(s);
+}
+public static void main(String[]args){
+A a=new A(sc.next());
+}
+}
+
+
+
+/* 33.	Create a Java Application where we have one class, it contains a default constructor, Single parameterized constructor, double parameterized constructor,
+ and Tripple parameterized constructor. invoke all these constructors under the main by giving dynamic inputs.*/
+
+import java.util.*;
+class A{
+static Scanner sc=new Scanner(System.in);
+A(){
+System.out.print("hlo");
+}
+A(int i){
+System.out.print(i);
+}
+A(boolean b,String s){
+System.out.print(b);
+System.out.print(s);
+}
+A(char c,String s){
+System.out.print(c);
+System.out.print(s);
+}
+public static void main(String[]args){
+A a=new A();
+new A(sc.nextInt());
+new A(sc.nextBoolean(),sc.next());
+new A(sc.next().charAt(0),sc.next());
+}
+}
+
+
+
+
+/*34.	Create a java application where we have one employee, they have to display the details emp ID, name, salary, designation, and mobile number by using
+ the parameterized constructor, then invoke the constructor under main by providing dynamic inputs. */
+
+import java.util.*;
+class employ{
+static Scanner sc=new Scanner(System.in);
+employ(int i,String s,int k,String g,float f){
+System.out.println("emp id"+i);
+System.out.println("name"+s);
+System.out.println("salary"+k);
+System.out.println("desig"+g);
+System.out.println("mob"+f);
+}
+public static void main(String[]args){
+employ a=new employ(sc.nextInt(),sc.next(),sc.nextInt(),sc.next(),sc.nextFloat());
+}
+}
+
+/*35.	Create a java app where we have one class, it contains a default constructor, double parameterized constructor, Tripple parameterized constructor,
+ methods like m1, m2, and m3 with parameters and return types then invoke all constructors under main by providing dynamic inputs,
+ invoke m1 under default constructor, m2 under double parameterized constructor and m3 under Tripple parameterized constructor by giving dynamic inputs*/
+
+import java.util.*;
+class A{
+static Scanner sc=new Scanner(System.in);
+A(){
+System.out.print("hlo");
+System.out.print(m1(sc.nextInt()));
+}
+A(boolean b,String s){
+System.out.print(b);
+System.out.print(s);
+System.out.print(m2(sc.next()));
+}
+A(char c,String s,int i){
+System.out.print(c);
+System.out.print(s);
+System.out.print(i);
+System.out.print(m3(sc.nextBoolean()));
+}
+int m1(int i){
+return i;
+}
+String m2(String s){
+return s;
+}
+boolean m3(boolean b){
+return b;
+}
+public static void main(String[]args){
+A a=new A();
+new A(sc.nextBoolean(),sc.next());
+new A(sc.next().charAt(0),sc.next(),sc.nextInt());
+}
+}
+
+
+/*36.	Create a Java Application where we have one static variable integer, two non-static variables Boolean and double, one non static method with parameter char and
+ returns long value, a default constructor and a parameterized constructor. then invoke all the properties under main by providing dynamic inputs. */
+
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+static int i;
+boolean b;
+double d;
+long m1(char c){
+System.out.print(c);
+return sc.nextLong();
+}
+A(){
+System.out.print("hi");
+}
+A(char c){
+System.out.print(c);
+}
+public static void main(String[]args){
+System.out.print(sc.nextInt());
+A a=new A();
+System.out.print(a.sc.nextBoolean());
+System.out.print(a.sc.nextDouble());
+new A(sc.next().charAt(0));
+System.out.print(a.m1(sc.next().charAt(0)));
+
+}
+
+
+/*37.	Create a java application where we need to create any two constructors and then invoke any one constructor under the main method 
+from there it has to invoke the remaining constructor*/
+
+import java.util.*;
+class A{
+static Scanner sc=new Scanner(System.in);
+A(String s){
+System.out.print(s);
+}
+A(){
+System.out.print("hi");
+new A(sc.next());
+}
+public static void main(String[]args){
+A a=new A();
+}
+}
+
+
+/*38.Create a java application where we need to create one object-parameterized constructor, it has to display a user-friendly message on the console
+ when we invoke this constructor under the main method. (opc)*/
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+A(){
+System.out.print("everyone");
+}
+A(A a){
+System.out.print("hi");
+}
+public static void main(String[]args){
+A a=new A(new A());
+//here we have to create default constructor in class bcoz no default constructor in class earlier
+}
+
+}
+
+
+// 39.construct main use:to give user defined values to instance or global variables
+
+import java.util.*;
+class A
+{
+int l;
+boolean d;
+static Scanner sc=new Scanner(System.in);
+A(int i,boolean b){
+l=i;
+d=b;
+}
+public static void main(String[]args){
+A a=new A(sc.nextInt(),sc.nextBoolean());
+System.out.print(a.l);
+System.out.print(a.d);
+}
+}
+
+
+
+/*40 create a Java application where we need to satisfy this keyword at a variable level.*/
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+int a=50;
+A(int a){
+System.out.print(a);
+this.a=a;
+System.out.print(this.a);
+}
+public static void main(String[]args){
+A a=new A(sc.nextInt());
+}
+}
+
+//use this.for variable level and method level but for constructor level use this():it should be in 1st line bcoz with this obj creation,logic execution,object
+ return wont occur.
+
+
+
+/* 41 create java application where we have one class it contains three methods m1 has a parameter integer and it is going to returns a String value,
+ method m2 having parameter float and it is going to return boolean value and method m3 having parameter string and it is going to return double value
+ then invoke m3 under main method, m2 under m3 and m1 under m2 by using this keyword with dynamic inputs. (this.java)*/
+
+import java.util.*;
+class A{
+static Scanner sc=new Scanner(System.in);
+String m1(int i){
+return sc.next();
+}
+boolean m2(float f){
+this.m1(sc.nextInt());
+return sc.nextBoolean();
+}
+double m3(String s){
+this.m2(sc.nextFloat());
+
+return sc.nextDouble();
+}
+public static void main(String[]args){
+A a=new A();
+a.m3(sc.next());//this cannot be used in static area
+}
+
+}
+
+
+/*42 Create a java application where we have one class it contains constructors like a single parameter as Integer, default, double parameter as String and boolean, 
+and Tripple parameter like double long and character. then invoke a single parameter under default, default under double parameter, and double under Tripple and
+ Tripple under main by using this keyword with dynamic inputs. (Z.java)*/
+
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+A(int i){
+System.out.print(i);
+}
+A(){
+this(sc.nextInt());
+}
+A(String s,Boolean b){
+this();
+System.out.print(s);
+System.out.print(b);
+}
+A(double d,long l,char c){
+this(sc.next(),sc.nextBoolean());
+System.out.print(d);
+System.out.print(l);
+System.out.print(c);
+}
+public static void main(String[]args){
+A a=new A(sc.nextDouble(),sc.nextLong(),sc.next().charAt(0));
+
+}
+
+
+
+
+
+}
+
+
+
+
+/* 43 create a java application where we need to satisfy this keyword at variable, method, and constructor levels. (X.java)*/
+import java.util.*;
+class A{
+static Scanner sc=new Scanner(System.in);
+void m1(){
+System.out.println("hi");
+}
+int a;
+A(int a){
+System.out.print("original");
+System.out.print(a);//jvm gives 1st preference to local varaiable,parameter also local variable
+this.a=a;
+System.out.print("created");
+System.out.print(a);
+this.m1();
+}
+A(boolean b,char c){
+this(sc.nextInt());
+System.out.print(b);
+System.out.print(c);
+}
+
+public static void main(String[]args){
+A a=new A(sc.nextBoolean(),sc.next().charAt(0));
+
+}
+}
+
+
+
+
+/*44 create a java application where we have one class it contains two instance variables without values, provide user-defined values for instance variables by
+ using double parameterized constructor then print those values while we invoke this constructor under main by providing dynamic inputs (N.java)*/
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+int i;
+String s;
+A(int i,String s){
+this.i=i;
+this.s=s;
+}
+public static void main(String[]args){
+A a=new A(sc.nextInt(),sc.next());
+System.out.print(a.i);
+System.out.print(a.s);
+}
+}
+
+//45. obj parameterised constructor or copy constructor concept
+import java.util.Scanner;
+class Car{
+
+	String brand;
+	String name;
+	String colour;
+	int model;
+	double price;
+	
+	Car(String brand, String name, String colour, int model, double price){
+
+		this.brand = brand;
+		this.name = name;
+		this.colour = colour;
+		this.model = model;
+		this.price = price;
+	}
+	Car(Car x){
+
+		this.brand = x.brand;	
+		this.name = x.name;
+		this.colour = x.colour;
+		this.model = x.model;
+		this.price = x.price;	
+	}
+	
+	
+	public static void main(String []args){
+		Scanner scan = new Scanner(System.in);
+		Car thar1 = new Car(scan.next(),scan.next(),scan.next(),scan.nextInt(),scan.nextDouble());
+
+
+		Car thar2 = new Car(thar1);//here we passed 1st car object directly
+		
+		System.out.println("original car details");
+		System.out.println(thar1.brand);
+		System.out.println(thar1.name);
+		System.out.println(thar1.colour);
+		System.out.println(thar1.model);
+		System.out.println(thar1.price);
+
+		
+		System.out.println("copied car details");
+		System.out.println(thar2.brand);
+		System.out.println(thar2.name);
+		System.out.println(thar2.colour);
+		System.out.println(thar2.model);
+		System.out.println(thar2.price);
+
+
+
+
+		
+	}
+
+}
+
+
+
+/*
+46	Create a Java application where we have an Organization with details like EmpId, EmpName, EmpSalary, EmpDesignation, and EmpWorkLocation, OrganizationName. 
+Create instances for Five employees. There is a method named EmployeeDetails with a Class variable as a parameter and it returns nothing. 
+Invoke this method under main and while invoking, According to user choice, the respective employee details should be displayed.Provide Dynamic inputs.
+	Note: Do not use an Import statement. 
+*/
+class Employee
+{
+	static java.util.Scanner sc = new java.util.Scanner(System.in);
+	int empId = sc.nextInt();
+	String empName = sc.next();
+	double empSalary = sc.nextDouble();
+	String empDesignation = sc.next();
+	String empworkLocation = sc.next();
+	String orgName = sc.next();
+	
+	static void empDetails(Employee emp){
+	
+		System.out.println(emp.empId);
+		System.out.println(emp.empName);
+		System.out.println(emp.empSalary);
+		System.out.println(emp.empDesignation);
+		System.out.println(emp.empworkLocation);
+		System.out.println(emp.orgName);
+	}
+
+	public static void main(String []args){
+
+		System.out.println("enter 1st employee details");
+		Employee emp1 = new Employee();
+		
+		System.out.println("enter 2nd employee details");
+		Employee emp2 = new Employee();
+
+		System.out.println("enter 3rd employee details");
+		Employee emp3 = new Employee();
+		
+		System.out.println("enter 4th employee details");
+		Employee emp4 = new Employee();
+
+		System.out.println("enter 5th employee details");
+		Employee emp5 = new Employee();
+
+		int n = sc.nextInt();
+
+		switch(n){
+		
+			case 1:
+				empDetails(emp1);
+				break;
+			case 2:
+				empDetails(emp2);
+				break;
+			case 3:
+
+				empDetails(emp3);
+				break;
+			case 4:
+			
+				empDetails(emp4);
+				break;
+			case 5:
+				empDetails(emp5);
+				break;
+			default:
+				System.out.println("invalid input");
+				break;
+				
+		}
+		
+
+
+
+	}
+}
+
+
+/*47 create a Java application where we have one class, it contains two instance variables without values and provides user-defined values for instance variables
+ by using the double parameterized constructor, we need to have one object parameterized constructor if we call the instance variables through an object of the
+ object parameterized constructor we need to get the same user-defined values whatever we are giving for the double parameterized constructor.*/
+import java.util.*;
+class A
+{
+static Scanner sc=new Scanner(System.in);
+int i;
+char c;
+A(int i,char c){
+System.out.print(i);
+System.out.print(c);
+this.i=i;
+this.c=c;
+System.out.print(i);
+System.out.print(c);
+}
+A(A x){
+this.i=x.i;
+this.c=x.c;
+}
+public static void main(String[]args){
+A a=new A(sc.nextInt(),sc.next().charAt(0));
+A obj=new A(a);
+
+}
+
+
+}
+
+
+
+/* 48 create a java application where we have a bank, it will provide customer details like account number, IFSC Code, and ATM Pin No. and available balance to the
+ customer then, the customer has to display all these values with respect to one user-defined method and then invoke that method under the main method. (I.java)*/
+//single inheritance(to change file from one location to another location  while execution use cd.. cd another location file name)
+
+
+import java.util.*;
+class bank
+{
+static Scanner sc=new Scanner(System.in);
+int acc=sc.nextInt();
+String ifsc=sc.next();
+int pin=sc.nextInt();
+double avlbal=sc.nextDouble();
+}
+class customer extends bank{
+void display()
+{
+System.out.print("cx account num"+acc);
+System.out.print("cx ifsc"+ifsc);
+System.out.print("cx pin num"+pin);
+System.out.print("cx avlbal"+avlbal);
+}
+public static void main(String[]args)
+{
+customer c1=new customer();
+c1.display();
+}
+}
+
+
+/* 49 Create a java application where we have one Mobile Manufacturing Company, they will design a respective branded mobile with specifications like RAM, ROM, OS Name
+, OS Version, Camera, Processor, Battery, Display Type, and price then, this mobile will be released into the wholesale market then the price has to increase, 
+from here it will be released into the retail market again price has to increase then from here this mobile will be purchased by the customer, customer has to display
+ all these values with updated price with respect to one user-defined method and then invoke display method under the main method. (Apple.java)*/
+
+//multilevel inheritance,here no constructor ,compiler creates by itself with super();
+
+import java.util.Scanner;
+class Mobile{
+Scanner sc=new Scanner(System.in);
+	int ram=sc.nextInt();
+	int rom=sc.nextInt();
+String osName=sc.next();
+String version=sc.next();
+String cam=sc.next();
+int process=sc.nextInt();
+String battery =sc.next();
+String display=sc.next();
+double price=sc.nextDouble();
+}
+class Wholesale extends Mobile{
+double total=price+1000;
+}
+class Retail extends Wholesale{
+double total1=total+2000;
+}
+class Customer extends Retail{
+void display(){
+System.out.println(ram+" "+rom+" "+osName+" "+version+" "+cam+" "+ process+" "+ battery+" "+ display+" "+total1);
+}
+public static void main(String[] args){
+Customer c=new Customer();
+c.display();
+}
+}
+
+    
+
+/* 50 Create a java application where we have a software company, it will provide details like EmpID, EmpDes, EmpSal, and EmpWorkLoc to the 5 employees, every employee
+ has to display their own details with respect to one method and then invoke all those methods under main.*/
+
+//hierarchial inheritance
+
+import java.util.*;
+class company
+{
+static Scanner sc=new Scanner(System.in);
+String empid=sc.next();
+String empdes=sc.next();
+float empsal=sc.nextFloat();
+String emploc=sc.next();
+}
+class emp1 extends company
+{
+void display()
+{
+System.out.println(empid+" "+empdes+" "+empsal+" "+emploc);
+}
+}
+class emp2 extends company
+{
+void display()
+{
+System.out.println(empid+" "+empdes+" "+empsal+" "+emploc);
+}
+}
+class emp3 extends company
+{
+void display()
+{
+System.out.println(empid+" "+empdes+" "+empsal+" "+emploc);
+}
+}
+class emp4 extends company
+{
+void display()
+{
+System.out.println(empid+" "+empdes+" "+empsal+" "+emploc);
+}
+}
+class emp5 extends company
+{
+void display()
+{
+System.out.println(empid+" "+empdes+" "+empsal+" "+emploc);
+}
+}
+/*we can inherit from one class to another class without extends.by object creation its possible*/
+
+class Main
+{
+static Scanner sc=new Scanner(System.in);
+public static void main(String[] args)
+{
+int n=sc.nextInt();
+switch(n)
+{
+
+case 1:
+emp1 e1=new emp1();
+e1.display();
+break;
+case 2:
+emp2 e2=new emp2();
+e2.display();
+break;
+case 3:
+emp3 e3=new emp3();
+e3.display();
+break;
+case 4:
+emp4 e4=new emp4();
+e4.display();
+break;
+case 5:
+emp5 e5=new emp5();
+e5.display();
+break;
+}
+}
+}
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
